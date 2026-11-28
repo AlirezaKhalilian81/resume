@@ -9,7 +9,7 @@ a{color:inherit}
 .hero{padding:72px 0 56px}
 .role{color:var(--amber);font-weight:600;margin-bottom:18px}
 h1{font-family:var(--f-display),sans-serif;font-weight:800;font-size:clamp(3.2rem,13vw,9.5rem);line-height:.92;letter-spacing:-.045em}
-.lead{max-width:48rem;font-size:1.2rem;color:var(--mute);margin:28px 0 36px}
+.lead{max-width:34rem;font-size:1.2rem;color:var(--mute);margin:28px 0 36px}
 .stage{border:1px solid var(--line);border-radius:18px;background:var(--stage);padding:10px}
 .agentwrap{position:relative}
 .agent{display:block;width:100%;aspect-ratio:14/6}
