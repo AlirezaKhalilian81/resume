@@ -9,7 +9,7 @@ a{color:inherit}
 .hero{padding:72px 0 56px}
 .role{color:var(--amber);font-weight:600;margin-bottom:18px}
 h1{font-family:var(--f-display),sans-serif;font-weight:800;font-size:clamp(3.2rem,13vw,9.5rem);line-height:.92;letter-spacing:-.045em}
-.lead{max-width:34rem;font-size:1.2rem;color:var(--mute);margin:28px 0 36px}
+.lead{max-width:48rem;font-size:1.2rem;color:var(--mute);margin:28px 0 36px}
 .stage{border:1px solid var(--line);border-radius:18px;background:var(--stage);padding:10px}
 .agentwrap{position:relative}
 .agent{display:block;width:100%;aspect-ratio:14/6}
@@ -51,5 +51,7 @@ dd{color:var(--ink)}
 .plink{text-decoration:none;border-bottom:1px solid var(--acc)}
 .plink:hover{color:var(--amber);border-color:var(--amber)}
 
-.lead[lang=fa]{font-family:var(--f-fa),system-ui,sans-serif;max-width:36rem;margin-left:auto;margin-right:0;text-align:right;line-height:1.9;font-size:1.15rem}
-@media (max-width:720px){.lead[lang=fa]{margin-left:0;max-width:none}}
+
+.who{display:flex;align-items:center;gap:16px;margin-bottom:22px}
+.who .role{margin:0}
+.avatar{width:88px;height:88px;border-radius:50%;object-fit:cover;border:2px solid var(--acc);box-shadow:0 0 0 5px var(--line)}

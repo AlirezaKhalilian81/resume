@@ -28,9 +28,12 @@ export default function Page() {
     <main>
       <ThemeToggle />
       <header className="hero">
-        <p className="role">Backend Developer</p>
+        <div className="who">
+          <img className="avatar" src="/avatar.jpg" alt="Reyhaneh Mohammadi" width="88" height="88" />
+          <p className="role">Backend Developer</p>
+        </div>
         <h1>Reyhaneh<br />Mohammadi</h1>
-        <p className="lead" lang="fa" dir="rtl">با Python، Django و FastAPI سرویس‌های وب می‌سازم و در کنارش هوش مصنوعی می‌خوانم. دنبال فرصتی برای کار در حوزه‌ی بک‌اند هستم.</p>
+        <p className="lead">I build web services with Python, Django and FastAPI, and I study AI alongside. I am looking for an opportunity to work in backend development.</p>
         <div className="stage">
           <Agent />
           <p className="cap">Live: a Q-learning agent (orange) learning to reach the goal (green). Brighter cells are higher learned value.</p>
